@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local IDE settings and private solver credentials
+.idea/
+.vscode/
+*.lic
+mosek.lic
