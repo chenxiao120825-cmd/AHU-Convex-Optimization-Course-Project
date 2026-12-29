@@ -1,0 +1,2 @@
+﻿dataset,model,step_type,lambda,residual_step,initial_step,decay_power,tolerance,max_iterations,iterations,cpu_seconds,wall_seconds,objective,last_recorded_residual,converged,mosek_status,reference_objective,objective_absolute_difference
+australian_scale,LASSO,decay,4.9,0.00015876391882863394,0.00015876391882863394,0.5,1e-06,10000,10000,0.546875,0.5753363000112586,150.8037871183422,1.9264608161194825,False,optimal,150.706605026528,0.09718209181420434

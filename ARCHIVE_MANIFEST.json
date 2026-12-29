@@ -1,0 +1,382 @@
+[
+  {
+    "path": ".gitignore",
+    "bytes": 281,
+    "sha256": "5ebb6ae7bcb1c4ee5df7f27b47f79fbfef07d5e534a5d8a98e996cf7e6ae82a8"
+  },
+  {
+    "path": "README.md",
+    "bytes": 10393,
+    "sha256": "5eab2a648ca26040a887fe0634f290d0ba749d1076bc6245cdd2bae87fdd1583"
+  },
+  {
+    "path": "依赖版本清单.txt",
+    "bytes": 610,
+    "sha256": "91150f4a29a78c637180817931fd0a4adae788743e0f3fd5793da98ec604901d"
+  },
+  {
+    "path": "实验/代码/proximal_project/practice/check_decay.py",
+    "bytes": 181,
+    "sha256": "1e3292bb93c6d89ddc9df27e0b543afd66d037540d4ab4564cd21a0e65540df3"
+  },
+  {
+    "path": "实验/代码/proximal_project/practice/check_logistic_gradient.py",
+    "bytes": 1687,
+    "sha256": "a96d87be065139048e7cb0b0bf8541aaf584370f715153909781409048272f40"
+  },
+  {
+    "path": "实验/代码/proximal_project/practice/compare_australian_logistic_steps.py",
+    "bytes": 1381,
+    "sha256": "4af196a7638d6cd6c78c55398a9824528d054d33eee060a07c4d4401149c2fd6"
+  },
+  {
+    "path": "实验/代码/proximal_project/practice/compare_australian_steps.py",
+    "bytes": 1340,
+    "sha256": "143f2766c0d675d922eefee3d70336ede1ab0a0ee4dc4052af2298ebf5ba52ff"
+  },
+  {
+    "path": "实验/代码/proximal_project/practice/compare_bodyfat.py",
+    "bytes": 1090,
+    "sha256": "1614df4688b0d5ef065d9a47e525846300a8c34458da5576e73e6344b1f4fb59"
+  },
+  {
+    "path": "实验/代码/proximal_project/practice/compare_bodyfat_steps.py",
+    "bytes": 1169,
+    "sha256": "af47a850554a8f53a9ac5645eee605f136f8062ac4a38155fac06ff959950026"
+  },
+  {
+    "path": "实验/代码/proximal_project/practice/lasso_solver.py",
+    "bytes": 4044,
+    "sha256": "4ff9cca365828a520b0013310dcf7e90b6a4bf9b2aefee58e9640e6ee4278d53"
+  },
+  {
+    "path": "实验/代码/proximal_project/practice/load_australian.py",
+    "bytes": 3341,
+    "sha256": "c715e1d7891790d586c6ce775793bb889ac40035df3e799f3e66003aee80427f"
+  },
+  {
+    "path": "实验/代码/proximal_project/practice/load_australian_backtracking.py",
+    "bytes": 4505,
+    "sha256": "a170592570d62e8dfbbbef971a245e184557088f490d0bb511ed5a237fb6a167"
+  },
+  {
+    "path": "实验/代码/proximal_project/practice/load_australian_decay.py",
+    "bytes": 4527,
+    "sha256": "db0397d2eb93a36a2939d99d91ac56ae0f5e86c353afdbd3d027a0f63affeb0c"
+  },
+  {
+    "path": "实验/代码/proximal_project/practice/load_australian_logistic.py",
+    "bytes": 4296,
+    "sha256": "7cada3ae97a2c2bcb63b017d0b3b330479ce646891d650e6805ee3a00908ed06"
+  },
+  {
+    "path": "实验/代码/proximal_project/practice/load_australian_logistic_backtracking.py",
+    "bytes": 4413,
+    "sha256": "584611aea7241746f0175d021050e224f0ed92a182b940f3b4f9fcf0196bb300"
+  },
+  {
+    "path": "实验/代码/proximal_project/practice/load_australian_logistic_decay.py",
+    "bytes": 4372,
+    "sha256": "ce77f5038abeb1b040e287275d3f91fc9aa370726b7338f76494f571da30469e"
+  },
+  {
+    "path": "实验/代码/proximal_project/practice/load_bodyfat.py",
+    "bytes": 4598,
+    "sha256": "28f40eb749bb59bc2e0cc42f916fff28a0dab734dafc8ea0053fb3a5182a8d2b"
+  },
+  {
+    "path": "实验/代码/proximal_project/practice/load_bodyfat_backtracking.py",
+    "bytes": 4682,
+    "sha256": "fa57ab3f1f9b69f3a6526e6967f27a75d7d0f4efcaccbfc33eab1a196cfe8cff"
+  },
+  {
+    "path": "实验/代码/proximal_project/practice/load_bodyfat_decay.py",
+    "bytes": 4228,
+    "sha256": "15e87c291f9be97604324ed2cc4f7f9da9d9d104e7287374269e0fab08df0054"
+  },
+  {
+    "path": "实验/代码/proximal_project/practice/load_bodyfat_lambda_0p001.py",
+    "bytes": 4613,
+    "sha256": "91fc27e7f4f7013f6136f388b321b21adcf6141cec9fbfd87ac07ccf3ddd628a"
+  },
+  {
+    "path": "实验/代码/proximal_project/practice/load_bodyfat_lambda_0p001_max10000.py",
+    "bytes": 4595,
+    "sha256": "6c82f54464c47a6594a71e07f17865a5c8b64deb5a7f71c6f8195242fa5f08e5"
+  },
+  {
+    "path": "实验/代码/proximal_project/practice/load_bodyfat_lambda_0p1.py",
+    "bytes": 4433,
+    "sha256": "b777b87ce8690c87a504a6f726b68bd4f51ec136bf72cffed850d85621125b84"
+  },
+  {
+    "path": "实验/代码/proximal_project/practice/logistic_solver.py",
+    "bytes": 4034,
+    "sha256": "5174eed93a95e62f738b8e92c48460ab34374a050c795e170077a90de2e5bcf5"
+  },
+  {
+    "path": "实验/代码/proximal_project/practice/project_paths.py",
+    "bytes": 859,
+    "sha256": "5f52adfaa54c683bd6bbb5790b9c22978e28732277def6b507d0a7f7d9ad1ef6"
+  },
+  {
+    "path": "实验/代码/proximal_project/practice/refresh_experiments.py",
+    "bytes": 1304,
+    "sha256": "45577a57f68d4df1ca70bb1a6cf58ea3ed4ce4994fc8deb6c04e1c3f479a4ec9"
+  },
+  {
+    "path": "实验/代码/proximal_project/practice/repeat_timing.py",
+    "bytes": 7033,
+    "sha256": "0adef0e1525413160952bb68d986470c1330c8e79913d2d5c9a3b905064a5c00"
+  },
+  {
+    "path": "实验/代码/proximal_project/practice/soft_threshold.py",
+    "bytes": 775,
+    "sha256": "8d89d3fcb8590d348588d8af1d5b8a797efdb502196fbb5d39efcea611ed9fba"
+  },
+  {
+    "path": "实验/代码/proximal_project/practice/summarize_results.py",
+    "bytes": 7763,
+    "sha256": "d288c0fcf7d6e3029b8c1ee6e34ac9346f5e7217986f1bfba5eff53eddeae6c5"
+  },
+  {
+    "path": "实验/图表/LASSO/australian/australian_backtracking_residual.png",
+    "bytes": 96045,
+    "sha256": "a1768d6b03ffa2982532edb4b8f3974ff896fd8f324232794a510437451e708d"
+  },
+  {
+    "path": "实验/图表/LASSO/australian/australian_decay_residual.png",
+    "bytes": 53600,
+    "sha256": "61862ca261cc29014da958e2c723256924c89f7d7eef94c8ddc9c9c064449a53"
+  },
+  {
+    "path": "实验/图表/LASSO/australian/australian_fixed_residual.png",
+    "bytes": 67791,
+    "sha256": "ab411460188302d0161ff76f1fe6440ea2c77fc51123388e01a178df96002687"
+  },
+  {
+    "path": "实验/图表/LASSO/australian/australian_steps_comparison.png",
+    "bytes": 80791,
+    "sha256": "ac1d7e052461ef626d24cdd70c5136e1793be83c9ea5d2a2e32326f7466d87a4"
+  },
+  {
+    "path": "实验/图表/LASSO/bodyfat/bodyfat_backtracking_residual.png",
+    "bytes": 84205,
+    "sha256": "fd94eb05be760a247159b1dd1e5ac0d4a1d124daa0bd9fde668b5f21c09e0e9c"
+  },
+  {
+    "path": "实验/图表/LASSO/bodyfat/bodyfat_decay_residual.png",
+    "bytes": 54890,
+    "sha256": "2097639327e56b06dda749e8df2f0457ee69b995ca2bab0810d2db61c220aaed"
+  },
+  {
+    "path": "实验/图表/LASSO/bodyfat/bodyfat_lambda_comparison.png",
+    "bytes": 98471,
+    "sha256": "c5433f086dd148f5077e9fcc7dc75643a3fa2fe6d9c11c56350b0338d9644811"
+  },
+  {
+    "path": "实验/图表/LASSO/bodyfat/bodyfat_residual.png",
+    "bytes": 71598,
+    "sha256": "661b9e8d381b31838aae7c119653856c5e359a07a7c3c40be018a12bb86079de"
+  },
+  {
+    "path": "实验/图表/LASSO/bodyfat/bodyfat_residual_lambda_0p001.png",
+    "bytes": 67339,
+    "sha256": "52b4b1a1da34ffd57bece66ed945e7d05e6294edf728f46fc3d08132b89d8160"
+  },
+  {
+    "path": "实验/图表/LASSO/bodyfat/bodyfat_residual_lambda_0p001_max30000.png",
+    "bytes": 71552,
+    "sha256": "1db9e0add87a1be97d441011219def68b84082268b9ec12462f32162cce2fda7"
+  },
+  {
+    "path": "实验/图表/LASSO/bodyfat/bodyfat_residual_lambda_0p1.png",
+    "bytes": 68543,
+    "sha256": "abd26d724c2bafc64c074229b5a5707b2978b828b9682722198b3633515924e8"
+  },
+  {
+    "path": "实验/图表/LASSO/bodyfat/bodyfat_steps_comparison.png",
+    "bytes": 77750,
+    "sha256": "3359c8a62f03f7f186009e411c1622e7d703bea79fde34040c4cde5c077f9b14"
+  },
+  {
+    "path": "实验/图表/LASSO/基础练习/lasso_curve.png",
+    "bytes": 18776,
+    "sha256": "83a48540f5d93234f655749d4fec90df4475e0f2de46ba9c346039847c9cd7f4"
+  },
+  {
+    "path": "实验/图表/LASSO/基础练习/lasso_residual.png",
+    "bytes": 28095,
+    "sha256": "891940c86c646092b6acf3ddf8dbcb4e07a3cedbba4f8a630afb74ae2c71f864"
+  },
+  {
+    "path": "实验/图表/Logistic_L1/australian/australian_logistic_backtracking_residual.png",
+    "bytes": 73398,
+    "sha256": "bfe2c4f36fe62a7a52f97c614b1520762901bc55e42d62945026ad1988f2a1bc"
+  },
+  {
+    "path": "实验/图表/Logistic_L1/australian/australian_logistic_decay_residual.png",
+    "bytes": 58303,
+    "sha256": "e04e81b62f143e501509ed3d22e4ad1d182398a3902e3d63b37ff32561fc71e0"
+  },
+  {
+    "path": "实验/图表/Logistic_L1/australian/australian_logistic_fixed_residual.png",
+    "bytes": 67925,
+    "sha256": "d4712d5c26185e3058ec5f95c069a24d559d8dc4ae4a87d4697af0abb62c9cbe"
+  },
+  {
+    "path": "实验/图表/Logistic_L1/australian/australian_logistic_steps_comparison.png",
+    "bytes": 96270,
+    "sha256": "34a248b82cd7f80852effbfdb11a812ebc019ea5cf6144ad4455ce09f4a028a4"
+  },
+  {
+    "path": "实验/数据集/australian/australian_scale",
+    "bytes": 71160,
+    "sha256": "86799bcc4dbcd41929a514fa181d1c1a40e01f009dee139d4141a194d7ecd9e3"
+  },
+  {
+    "path": "实验/数据集/bodyfat/bodyfat_scale",
+    "bytes": 44525,
+    "sha256": "0407ae0c51cde1680850bf912ab701cd68826059738f3637d5d97ece49799912"
+  },
+  {
+    "path": "实验/结果/LASSO/australian/australian_backtracking_history.csv",
+    "bytes": 19043,
+    "sha256": "44f2bc4220820d7456876bed3764e2e795e20ca5ba72eace7c69bfbe4b430c43"
+  },
+  {
+    "path": "实验/结果/LASSO/australian/australian_backtracking_result.csv",
+    "bytes": 451,
+    "sha256": "3977c3db9f991ea5028d7306b156047626c0c052351e930b92ecea2d717563ca"
+  },
+  {
+    "path": "实验/结果/LASSO/australian/australian_decay_history.csv",
+    "bytes": 510020,
+    "sha256": "1e2853704be739dd6c42593aba5c54678dcc7cba98acd60e52a54fe9a8d84c1f"
+  },
+  {
+    "path": "实验/结果/LASSO/australian/australian_decay_result.csv",
+    "bytes": 459,
+    "sha256": "06469b259283872139570389ec2081a610f07d10b190d58cf4877f6d12b9bacc"
+  },
+  {
+    "path": "实验/结果/LASSO/australian/australian_fixed_history.csv",
+    "bytes": 402869,
+    "sha256": "688f10772bb05f95db74f5e305f66019aa43efe20098b5bac84bdb8693cc63ad"
+  },
+  {
+    "path": "实验/结果/LASSO/bodyfat/bodyfat_backtracking_result.csv",
+    "bytes": 221,
+    "sha256": "ebcb32b7122420603361f3e696d43958965a2dce9419e464b73854824ce46627"
+  },
+  {
+    "path": "实验/结果/LASSO/bodyfat/bodyfat_backtracking_result_history.csv",
+    "bytes": 7874,
+    "sha256": "1fb1f0327a91db5f5076711222a7a12cde2c869841f15987c88e308c13caa7f8"
+  },
+  {
+    "path": "实验/结果/LASSO/bodyfat/bodyfat_decay_result.csv",
+    "bytes": 216,
+    "sha256": "0d5e146ad488ab4ecea2da1ef200232614969599891902075b90c2a2acb2ae90"
+  },
+  {
+    "path": "实验/结果/LASSO/bodyfat/bodyfat_decay_result_history.csv",
+    "bytes": 510020,
+    "sha256": "01c79f7212624e877bf4f5986745afe781dd5435bffcb94f6c0192348351fe14"
+  },
+  {
+    "path": "实验/结果/LASSO/bodyfat/bodyfat_result.csv",
+    "bytes": 222,
+    "sha256": "486a3fc837dd527b067eef2f5ed5ac77a64859dee2ebeebe71b80334cfff4ad2"
+  },
+  {
+    "path": "实验/结果/LASSO/bodyfat/bodyfat_result_history.csv",
+    "bytes": 155060,
+    "sha256": "de1bc88dcee15c366ec1b08129b1b24a36e28a48a563c3a2c6b2d3640150524c"
+  },
+  {
+    "path": "实验/结果/LASSO/bodyfat/bodyfat_result_lambda_0p001.csv",
+    "bytes": 224,
+    "sha256": "4f8fcdc7061e4c02c52b8f2abb400cff9d212fb7665e35d072c7a566fed9aa9c"
+  },
+  {
+    "path": "实验/结果/LASSO/bodyfat/bodyfat_result_lambda_0p001_history.csv",
+    "bytes": 510020,
+    "sha256": "2b4495e18ab5aa2cd0611613d69351a8167528805276aa53422975e3d1f43f8c"
+  },
+  {
+    "path": "实验/结果/LASSO/bodyfat/bodyfat_result_lambda_0p001_max30000.csv",
+    "bytes": 225,
+    "sha256": "729d0cc718d4953542401dbfb88ee8aa8612533c2ef9da54bd41a75445c63273"
+  },
+  {
+    "path": "实验/结果/LASSO/bodyfat/bodyfat_result_lambda_0p001_max30000_history.csv",
+    "bytes": 723863,
+    "sha256": "0012c82d43ba9c345620fc0bfe8c003620b88c0fba8234fc523f8871d6aa38bc"
+  },
+  {
+    "path": "实验/结果/LASSO/bodyfat/bodyfat_result_lambda_0p1.csv",
+    "bytes": 224,
+    "sha256": "cc5c01a04524a987a8cdaebbeaa80b3ca363fffc8679c1029e8fa6e7161f33ff"
+  },
+  {
+    "path": "实验/结果/LASSO/bodyfat/bodyfat_result_lambda_0p1_history.csv",
+    "bytes": 54743,
+    "sha256": "dabc4323cf7ddde5782a14217bd3c6846362ede5018d6cfe9166abfcfc7d50c4"
+  },
+  {
+    "path": "实验/结果/Logistic_L1/australian/australian_logistic_backtracking_history.csv",
+    "bytes": 207386,
+    "sha256": "7a83e97b8e93c35c157d8b0abcc1758c1d51e0b974bb78dc8e5e3fc7e895e6b7"
+  },
+  {
+    "path": "实验/结果/Logistic_L1/australian/australian_logistic_backtracking_result.csv",
+    "bytes": 476,
+    "sha256": "05d5672cc79fe3e90e9a8e0657839d8902e0a8ece078fe348952fa0ca3476e05"
+  },
+  {
+    "path": "实验/结果/Logistic_L1/australian/australian_logistic_decay_history.csv",
+    "bytes": 510020,
+    "sha256": "dc81573f31a047130aada4ce5be171f4f950bd3e5fd8a9342da8562ef8b3453e"
+  },
+  {
+    "path": "实验/结果/Logistic_L1/australian/australian_logistic_decay_result.csv",
+    "bytes": 484,
+    "sha256": "f9593a7f89ad73db4eb91c6f80f68e67037504ca6be7c11c8a0cc7c73694caf4"
+  },
+  {
+    "path": "实验/结果/Logistic_L1/australian/australian_logistic_fixed_history.csv",
+    "bytes": 473453,
+    "sha256": "495371ae63686cadc766ebc02696af916b3802cc9f28d65dae809b953a80983c"
+  },
+  {
+    "path": "实验/结果/Logistic_L1/australian/australian_logistic_fixed_result.csv",
+    "bytes": 426,
+    "sha256": "eb4a790b597d11fc93df98aefbbe0b609db31723fc9783942827742e3ec2bb00"
+  },
+  {
+    "path": "实验/结果/实验汇总/20261219_010950_867058/bodyfat正则化参数汇总.csv",
+    "bytes": 1103,
+    "sha256": "27e46368bad555d74ab36017181042699afe6bede869a226a806e12b305585ef"
+  },
+  {
+    "path": "实验/结果/实验汇总/20261219_010950_867058/三种步长汇总.csv",
+    "bytes": 3276,
+    "sha256": "f9373b6d0be78779bd38903a3a4590c8bf8f25b519fe55a51136965f4032f80d"
+  },
+  {
+    "path": "实验/结果/实验汇总/20261219_010950_867058/实验结果核对.md",
+    "bytes": 2587,
+    "sha256": "a928c1cdc202d32d41973449f30c0121f47ec50a75439bd64b771588f0f54fd2"
+  },
+  {
+    "path": "实验/结果/重复计时/20261219_010950_867058/timing_runs.csv",
+    "bytes": 15213,
+    "sha256": "796e24d24e4202d70d9a8bbc430c03ac7d8788ed4e7461df3282b6e61e172608"
+  },
+  {
+    "path": "实验/结果/重复计时/20261219_010950_867058/timing_summary.csv",
+    "bytes": 3756,
+    "sha256": "f2c1662be7767b8b7f76dbbb00da8fa0e9504e34e6727af841ad1f5ad7cfe674"
+  }
+]

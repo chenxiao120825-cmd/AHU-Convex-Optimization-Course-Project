@@ -1,0 +1,2 @@
+﻿dataset,lambda,step,iterations,cpu_seconds,wall_seconds,objective,last_recorded_residual
+bodyfat_scale,1.8226412944540007,0.0012715404850818194,3040,0.140625,0.1467482000007294,6.348025796449376,9.995919208694063e-07

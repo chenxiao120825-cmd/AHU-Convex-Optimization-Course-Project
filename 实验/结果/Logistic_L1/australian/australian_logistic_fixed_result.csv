@@ -1,0 +1,2 @@
+﻿dataset,model,step_type,lambda,step,tolerance,max_iterations,iterations,cpu_seconds,wall_seconds,objective,last_recorded_residual,converged,mosek_status,reference_objective,objective_absolute_difference
+australian_scale,Logistic_L1,fixed,0.0035507246376811595,0.43818841596702973,1e-06,10000,9283,0.671875,0.6646731000510044,0.35176500237207214,9.99302384739083e-07,True,optimal,0.35176500208650263,2.855695124814872e-10

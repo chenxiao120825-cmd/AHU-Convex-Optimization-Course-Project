@@ -1,0 +1,15 @@
+# 凸优化大作业：本次实际验证环境的直接依赖版本
+# Python 3.12.16（解释器，不通过本文件安装）
+# 操作系统：Windows 11 家庭中文版
+# 此文件可供 pip -r 读取，但不是包含全部间接依赖的环境锁文件。
+# 新环境的安装流程尚未另外执行验证；本机已有环境无需重装。
+
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+scikit-learn==1.9.1
+cvxpy==1.9.4
+Mosek==11.2.9
+
+# MOSEK 还需要使用者自己的有效许可证，设置方法见 README.md。
+# csv、time、pathlib、os、datetime、runpy、warnings 等为 Python 标准库。
